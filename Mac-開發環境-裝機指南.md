@@ -22,7 +22,6 @@ $ xcode-select --install
 
 ```bash
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-$ brew update
 ```
 
 ### 安裝 Git
@@ -102,10 +101,10 @@ $ gem install rails
 
 > 我們使用 [NVM (Node Version Manager)](https://github.com/creationix/nvm) 來安裝各版獨立的 node 環境，便於日後隨意切換版本。
 
-### 使用 Homebrew 安裝 NVM (Node Version Manager)
+### 安裝 [NVM (Node Version Manager)](https://github.com/creationix/nvm)
 
 ```bash
-$ brew install nvm
+$ curl https://raw.githubusercontent.com/creationix/nvm/v0.24.1/install.sh | bash
 ```
 
 為了在 terminal 直接使用 `nvm` 指令，需要執行以下命令把 `source $(brew --prefix nvm)/nvm.sh` 這行 script 加入 `.bash_profile`，讓它在每次開啓 shell 時自動執行：
