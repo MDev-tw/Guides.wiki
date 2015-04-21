@@ -111,13 +111,9 @@ $ gem install rails
 $ curl https://raw.githubusercontent.com/creationix/nvm/v0.24.1/install.sh | bash
 ```
 
-為了在 terminal 直接使用 `nvm` 指令，需要執行以下命令把 `source $(brew --prefix nvm)/nvm.sh` 這行 script 加入 `.bash_profile`，讓它在每次開啓 shell 時自動執行：
+<del>為了在 terminal 直接使用 `nvm` 指令，需要執行以下命令把 `source $(brew --prefix nvm)/nvm.sh` 這行 script 加入 `.bash_profile`，讓它在每次開啓 shell 時自動執行：(如果使用 zsh 的話將 `.bash_profile` 改成 `.zshrc`，又或是 `.shell_profile`、`.profile_after_initialized` 等)</del>
 
-```bash
-$ echo "source $(brew --prefix nvm)/nvm.sh" >> .bash_profile
-```
-
-(如果使用 zsh 的話將 `.bash_profile` 改成 `.zshrc`，又或是 `.shell_profile`、`.profile_after_initialized` 等)
+_現在會自動加到 `.bashrc`_
 
 然後重新開啟 terminal 視窗，執行 `$ nvm` 就可以看到 nvm 的說明了。
 
