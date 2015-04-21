@@ -36,6 +36,10 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 $ brew install imagemagick
 ```
 
+### 安裝系統 [Node.js](https://nodejs.org/)
+
+前往 [https://nodejs.org/download/](https://nodejs.org/download/)，選擇 Macintosh Installer 下載並安裝。
+
 ### 安裝 Qt
 
 > 跑一些自動化測試會用到 Qt，例如使用 `capybara-webkit`。
