@@ -67,6 +67,8 @@ $ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804B
 $ \curl -sSL https://get.rvm.io | bash -s stable
 ```
 
+> TIP: RVM 在安裝時會把相關的 loading script 自動加進 `~/.bashrc`、`~/.zshrc` 和 `~/.profile` 裡，讓它每次在開啟新 shell 時都會載入。如果使用進階的方式管理 dotfiles 的話，就將那幾行 script 改放到 `.shell_profile`、`.profile_after_initialized` 等你想放的地方即可。注意 RVM 一定要擺在最後 load (e.g. 放在 NVM 之後)，不然 RVM 會該 (NVM 不會)。
+
 ### 使用 RVM 安裝 Ruby
 
 ```bash
@@ -92,8 +94,6 @@ $ rvm use 2.2.0 --default
 ```bash
 $ echo 'gem: --no-document' > ~/.gemrc
 ```
-
-> TIP: RVM 在安裝時會把相關的 loading script 自動加進 `~/.bashrc`、`~/.zshrc` 和 `~/.profile` 裡，讓它每次在開啟新 shell 時都會載入。如果使用進階的方式管理 dotfiles 的話，就將那幾行 script 改放到 `.shell_profile`、`.profile_after_initialized` 等你想放的地方即可。注意 RVM 一定要擺在最後 load (e.g. 放在 NVM 之後)，不然 RVM 會該 (NVM 不會)。
 
 __`如果沒有要進行 Rails 的開發，可以在此打住`__
 
