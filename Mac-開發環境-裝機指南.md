@@ -28,6 +28,10 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 
 系統內建的 Git 通常比較舊，跑 `$ brew install git` 可以用 Homebrew 安裝最新版本。
 
+### 安裝系統 [Node.js](https://nodejs.org/)
+
+前往 [https://nodejs.org/download/](https://nodejs.org/download/)，選擇 Macintosh Installer 下載並安裝。
+
 ### 安裝 ImageMagick
 
 > ImageMagick 是一個開源的影像處理套裝，也被不少需要對圖片進行裁切、縮放、濾鏡的套件依賴。
@@ -35,10 +39,6 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 ```bash
 $ brew install imagemagick
 ```
-
-### 安裝系統 [Node.js](https://nodejs.org/)
-
-前往 [https://nodejs.org/download/](https://nodejs.org/download/)，選擇 Macintosh Installer 下載並安裝。
 
 ### 安裝 Qt
 
@@ -93,6 +93,8 @@ $ rvm use 2.2.0 --default
 $ echo 'gem: --no-document' > ~/.gemrc
 ```
 
+> TIP: RVM 在安裝時會把相關的 loading script 自動加進 `~/.bashrc`、`~/.zshrc` 和 `~/.profile` 裡，讓它每次在開啟新 shell 時都會載入。如果使用進階的方式管理 dotfiles 的話，就將那幾行 script 改放到 `.shell_profile`、`.profile_after_initialized` 等你想放的地方即可。注意 RVM 一定要擺在最後 load (e.g. 放在 NVM 之後)，不然 RVM 會該 (NVM 不會)。
+
 __`如果沒有要進行 Rails 的開發，可以在此打住`__
 
 ### 安裝 Rails
@@ -115,11 +117,11 @@ $ gem install rails
 $ curl https://raw.githubusercontent.com/creationix/nvm/v0.24.1/install.sh | bash
 ```
 
-<del>為了在 terminal 直接使用 `nvm` 指令，需要執行以下命令把 `source $(brew --prefix nvm)/nvm.sh` 這行 script 加入 `.bash_profile`，讓它在每次開啓 shell 時自動執行：(如果使用 zsh 的話將 `.bash_profile` 改成 `.zshrc`，又或是 `.shell_profile`、`.profile_after_initialized` 等)</del>
-
-_現在會自動加到 `.bashrc`_
-
 然後重新開啟 terminal 視窗，執行 `$ nvm` 就可以看到 nvm 的說明了。
+
+> TIP: NVM 在安裝時會把相關的 loading script 自動加進 `~/.bashrc`，讓它每次在開啟新 shell 時都會載入。如果使用 zsh 或其他 shell 的話，需要手動把 `export NVM_DIR="/Users/OOOO/.nvm"`、`[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm` 手動加進（例如）`~/.zshrc` 裡。又或是有用進階的方式管理 dotfiles 的話，就將它改放到 `.shell_profile`、`.profile_after_initialized` 等。
+
+> TIP: 如果裝完 NVM 後 RVM 出現 `Warning! PATH is not properly set up, ... is not at first place ...` 的警告，有可能是因為 NVM 安裝時在 `~/.bashrc` 檔末也加了東西，導致 RVM 偵測不到它在 `~/.bashrc` 的載入 script，這時只要改一下 `~/.bashrc` 的指令順序，把 `export PATH="$PATH:$HOME/.rvm/bin" # Add RVM to PATH for scripting`、`[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm" # Load RVM into a shell session *as a function*` 兩行移到最後面就好了。
 
 ### 使用 NVM 安裝 Node.js
 
