@@ -30,7 +30,15 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 
 ### 安裝系統 [Node.js](https://nodejs.org/)
 
+> Mac OS X 系統內並無內建 Node.js，需要自行安裝。
+
 前往 [https://nodejs.org/download/](https://nodejs.org/download/)，選擇 Macintosh Installer 下載並安裝。
+
+### 安裝 Java
+
+> 有時候需要使用與 Java 有關的開發工具，必須安裝 Java Platform (JDK)。
+
+前往 [http://www.oracle.com/technetwork/java/javase/downloads](http://www.oracle.com/technetwork/java/javase/downloads)，點選 Java SE Downloads 下的 Java Download 圖示進到下載頁面，在 Java SE Development Kit 下勾選「Accept License Agreement」然後下載 Mac OS X x64 版來安裝。
 
 ### 安裝 ImageMagick
 
@@ -46,6 +54,15 @@ $ brew install imagemagick
 
 ```bash
 $ brew install qt
+```
+
+### 安裝 Graphviz
+
+> Graphviz 是一個被廣泛運用的命令行關係圖繪製軟體，同時被 rails-erd 等自動 ERD 繪製工具所需要。
+
+```bash
+$ brew install gts librsvg freetype
+$ brew install graphviz --with-bindings --with-freetype --with-librsvg --with-pango
 ```
 
 ---
