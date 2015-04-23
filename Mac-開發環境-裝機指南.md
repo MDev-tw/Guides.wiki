@@ -168,15 +168,21 @@ $ nvm alias default v0.10.32
 $ brew install postgres
 ```
 
-讓 PostgreSQL 服務在開機時啟動：
+讓 PostgreSQL 服務在開機時啟動，以及立即啟動服務：
 
 ```bash
 $ mkdir -p ~/Library/LaunchAgents
-$ cp $(brew --prefix postgres)/homebrew.mxcl.postgresql.plist ~/Library/LaunchAgents/
-$ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
+$ ln -sfv /usr/local/opt/postgresql/*.plist ~/Library/LaunchAgents
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 ```
 
-> TIP: `~/Library/LaunchAgents` 是 user-specific 的啟動檔目錄，若要讓全系統所有使用者都通用可以改成 `/System/Library/LaunchAgents`。
+建立預設使用者：
+
+```bash
+$ createuser postgres --superuser --createrole --createdb --replication
+```
+
+這時應該要可以用 `$ psql --username=postgres` 登入資料庫。
 
 ### MongoDB
 
@@ -184,6 +190,14 @@ $ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 
 ```bash 
 $ brew install mongodb
+```
+
+讓 MongoDB 服務在開機時啟動：
+
+```bash
+$ mkdir -p ~/Library/LaunchAgents
+$ ln -sfv /usr/local/opt/mongodb/*.plist ~/Library/LaunchAgents
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist
 ```
 
 --
