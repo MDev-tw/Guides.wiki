@@ -158,10 +158,46 @@ $ nvm alias default v0.10.32
 
 ---
 
+## 資料庫／系統服務
+
+### PostgreSQL
+
+使用 Homebrew 安裝 PostgreSQL：
+
+```bash 
+$ brew install postgres
+```
+
+讓 PostgreSQL 服務在開機時啟動：
+
+```bash
+$ mkdir -p ~/Library/LaunchAgents
+$ cp $(brew --prefix postgres)/homebrew.mxcl.postgresql.plist ~/Library/LaunchAgents/
+$ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
+```
+
+> TIP: `~/Library/LaunchAgents` 是 user-specific 的啟動檔目錄，若要讓全系統所有使用者都通用可以改成 `/System/Library/LaunchAgents`。
+
+### MongoDB
+
+使用 Homebrew 安裝 MongoDB：
+
+```bash 
+$ brew install mongodb
+```
+
+--
+
 ## 開發工具
 
+## 使用 [lunchy](https://github.com/eddiezane/lunchy) 來管理啟動服務
+
+> [lunchy](https://github.com/eddiezane/lunchy) 包裝了原本用來操作 [launchd](http://en.wikipedia.org/wiki/Launchd) (OS X 用來管理作業系統 services 及 processes 所用之框架) 的 `launchctl`，讓我們得以使用 linux-like 的 (例如) `lunchy start postgres` 來取代原本的 `launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`。
+
+```bash
+$ sudo /usr/bin/gem install lunchy
+```
+
+> TIP: 系統指令工具類的 gem 可以用 sudo 裝，就不會被 rvm 切換 ruby 或 gemset 影響。
+
 ### 使用 [Pow](http://pow.cx/) 作為開發用伺服器
-
-### 使用 [Postgres.app](http://postgresapp.com/) 架起開發用 PostgreSQL 資料庫
-
-### 使用 [MongoDB.app](https://github.com/gcollazo/mongodbapp) 架起開發用 MongoDB 資料庫
