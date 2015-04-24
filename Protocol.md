@@ -1,5 +1,10 @@
 ## Flow
 
+- 使用 [Guides wiki @GitHub](https://github.com/MDev-tw/Guides/wiki) 制訂通用標準及規範。
+- 使用 [Hackpad](https://mdev.hackpad.com) 收集各式資源。
+- 使用 Evernote 撰寫筆記。
+- 使用 Slack 進行團隊討論。
+
 ### Asynchronous (異步)
 
 - 夥伴工作時，請勿直接衝去找他談話、問問題，如此會打斷對方手上的工作或專注力 (除非是在同一張桌子共同作業可以直接對話、喊人)。應該以私訊請求討論、或完整描述問題狀況，待其工作到一段落時再處理。
@@ -12,7 +17,7 @@
 
 ## Git
 
-無論如何，在專案之初就使用 Git 版本控管。
+無論如何，在專案之初就使用 Git 做版本控管。Project 剛 new 出來第一時間就要立即 git init 然後 commit，再做其他事。
 
 ### Committing Code
 
@@ -24,5 +29,5 @@
   - `Docs: ` - 沒有更動程式碼，純粹新增註解或文件。
   - `Fix: ` - 修復 bug。
   - `Refactor: ` - 在不影響功能或無需改寫測試的情況下重構程式。
-  - `Style: ` - 修正不良的 coding style，而沒有實際改動程式。
+  - `Style: ` - 修正不良的 coding style，而沒有實際改動程式邏輯。
   - `Test: ` - 增加自動化測試。
