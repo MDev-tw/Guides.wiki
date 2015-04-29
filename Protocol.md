@@ -41,6 +41,6 @@
 
 ## Server-Side Programming
 
-- 遵守 [The Twelve-Factor App](http://12factor.net/) 宣言，使你的程式容易被其他人部署、相容於主流平台，容易維運並且保留水平擴展性。
+- 遵守 [The Twelve-Factor App](http://12factor.net/) 宣言，使你的程式容易被其他人部署、相容於主流平台，易於維運並且保留水平擴展性。
 - 由環境變數 (environment variable) 讀入所有因環境而異的配置 (config)，或不可放進版本控管中的秘密內容，例如資料庫連線資訊、第三方 API 的 secret key ...。
 - 將範例的環境變數配置檔案 (例如 `.sample.env`) 納入版本控管中。
