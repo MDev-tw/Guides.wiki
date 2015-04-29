@@ -33,3 +33,8 @@
   - `Test: ` - 增加自動化測試。
 
 ### Maintaining Repo
+
+- 避免將專屬於個人使用的檔案 commit 進 repo。
+- 避免將大檔案 (> 1MB) 納入版本控管。需要加入圖片時，請盡可能只放入最終成品、且壓縮過的檔案。
+- 開 feature-branch 來寫新功能。
+- 在 branch 上工作時，持續的 rebase 或 merge 來自 master 的變更，並及時解決整合問題。
