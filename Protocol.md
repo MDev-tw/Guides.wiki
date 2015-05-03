@@ -45,6 +45,13 @@
 - 由環境變數 (environment variable) 讀入所有因環境而異的配置 (config)，或不可放進版本控管中的秘密內容，例如資料庫連線資訊、第三方 API 的 secret key ...。
 - 將範例的環境變數配置檔案 (例如 `.sample.env`) 納入版本控管中。
 
+### 環境變數
+
+增加新使用的環境變數時，需要檢查並更新的檔案 (若有)：
+
+- `.sample.env` (範例配置)
+- `app.json` ([app.json](https://github.com/app-json/app.json) 中的環境變數描述)
+
 ### Rails
 
 [[Rails Protocol]]
