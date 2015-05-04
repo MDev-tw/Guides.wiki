@@ -32,6 +32,18 @@
   - `Style: ` - 修正不良的 coding style，而沒有實際改動程式邏輯。
   - `Test: ` - 增加自動化測試。
 
+範例：
+
+```
+Refactor: kill N+1 query in User#owns_active_groups?
+
+There was an N+1 query firing when we checked if a `user` owns
+any `group` with more then one post.
+
+This change refactors the check to a single query. It may make sense later to
+move this query elsewhere entirely.
+```
+
 ### Maintaining Repo
 
 - 避免將專屬於個人使用的檔案 commit 進 repo。
