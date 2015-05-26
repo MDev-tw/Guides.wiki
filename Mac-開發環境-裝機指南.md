@@ -216,6 +216,8 @@ $ ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
 ```
 
+這時在 terminal 輸入 `redis-cli ping` 應該要能得到一個 `PONG`。
+
 --
 
 ## 開發工具
