@@ -200,6 +200,22 @@ $ ln -sfv /usr/local/opt/mongodb/*.plist ~/Library/LaunchAgents
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist
 ```
 
+### Redis
+
+使用 Homebrew 安裝 Redis：
+
+```bash 
+$ brew install redis
+```
+
+讓 Redis 服務在開機時啟動，以及立即啟動 redis 服務：
+
+```bash
+$ mkdir -p ~/Library/LaunchAgents
+$ ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
+```
+
 --
 
 ## 開發工具
