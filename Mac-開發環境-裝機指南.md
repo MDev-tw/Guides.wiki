@@ -89,6 +89,7 @@ $ \curl -sSL https://get.rvm.io | bash -s stable
 ### 使用 RVM 安裝 Ruby
 
 ```bash
+$ source ~/.rvm/scripts/rvm
 $ rvm install 2.2.0
 ```
 
